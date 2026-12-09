@@ -1,0 +1,4 @@
+  File "/net/spaces/scratch/anustupb-scratch2/aifs_single_v2/scripts/inference/run_AIFS_v2.py", line 46
+    LAT_MIN, LAT_MAX = 6.5, 38d.5
+                             ^
+SyntaxError: invalid decimal literal

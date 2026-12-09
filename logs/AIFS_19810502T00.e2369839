@@ -1,0 +1,69 @@
+INFO:root:Loading input state for date: 19810502T00
+INFO:root:Input state for 19810502T00 not found at /net/spaces/scratch/anustupb-scratch2/aifs_single_v2/IC/IC_state/input_state_19810502T00.pkl, generating new state.
+INFO:root:Opening ERA5 store...
+/net/spaces/scratch/marchakitus-scratch2/conda-envs/AIFSv2/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.15) which Google will stop supporting in new releases of google.api_core once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.api_core past that date.
+  warnings.warn(message, FutureWarning)
+/net/spaces/scratch/marchakitus-scratch2/conda-envs/AIFSv2/lib/python3.11/site-packages/google/api_core/_python_version_support.py:273: FutureWarning: You are using a Python version (3.11.15) which Google will stop supporting in new releases of google.cloud.storage_control_v2 once it reaches its end of life (2027-10-24). Please upgrade to the latest Python version, or at least Python 3.12, to continue receiving updates for google.cloud.storage_control_v2 past that date.
+  warnings.warn(message, FutureWarning)
+INFO:gcsfs:gcsfs experimental features enabled via GCSFS_EXPERIMENTAL_ZB_HNS_SUPPORT.
+INFO:root:Getting pressure level data...
+INFO:root:Getting surface level data...
+INFO:root:Processing surface level data...
+INFO:root:Processing pressure level data...
+INFO:root:Making input state...
+INFO:root:Modifying input state for AIFSv2 compatibility...
+INFO:root:Popping unnecessary fields...
+INFO:root:Applying land-sea mask to soil fields...
+INFO:root:Input state preparation complete.
+INFO:root:Running forecast for date: 1981-05-02 00:00:00 with checkpoint: /net/spaces/scratch/anustupb-scratch2/aifs_single_v2/checkpoints/aifs-single-mse-2.0.ckpt
+INFO:anemoi.inference.runner:Using SimpleRunner runner, device=cuda
+WARNING:anemoi.utils.checkpoints:The metadata file 'ai-models.json' is deprecated. New versions of checkpoints will write to 'anemoi.json' instead.
+WARNING:anemoi.inference.runners.simple:Coupled forcings are not supported by this runner: ['lsm', 'sdor', 'slor', 'wmb', 'z']
+INFO:anemoi.inference.runners.simple:Constant computed forcing: ComputedForcings(['cos_latitude', 'cos_longitude', 'sin_latitude', 'sin_longitude'])
+INFO:anemoi.inference.runners.simple:Dynamic computed forcing: ComputedForcings(['cos_julian_day', 'cos_local_time', 'insolation', 'sin_julian_day', 'sin_local_time'])
+INFO:anemoi.inference.runner:--------------------------------------------------------------------------------
+INFO:anemoi.inference.runner:Input state:
+INFO:anemoi.inference.runner:  ['wmb', 'h1012', 'h1214', 'h1417', 'h1721', 'h2125', 'h2530', 'cdww', 'mwp', 'swh', '10u', '10v', '2d', '2t', 'msl', 'skt', 'sp', 'tcw', 'lsm', 'z', 'slor', 'sdor', 'stl1', 'stl2', 'swvl1', 'swvl2', 'sd', 'z_1000', 'z_925', 'z_850', 'z_700', 'z_600', 'z_500', 'z_400', 'z_300', 'z_250', 'z_200', 'z_150', 'z_100', 'z_50', 'z_10', 't_1000', 't_925', 't_850', 't_700', 't_600', 't_500', 't_400', 't_300', 't_250', 't_200', 't_150', 't_100', 't_50', 't_10', 'u_1000', 'u_925', 'u_850', 'u_700', 'u_600', 'u_500', 'u_400', 'u_300', 'u_250', 'u_200', 'u_150', 'u_100', 'u_50', 'u_10', 'v_1000', 'v_925', 'v_850', 'v_700', 'v_600', 'v_500', 'v_400', 'v_300', 'v_250', 'v_200', 'v_150', 'v_100', 'v_50', 'v_10', 'q_1000', 'q_925', 'q_850', 'q_700', 'q_600', 'q_500', 'q_400', 'q_300', 'q_250', 'q_200', 'q_150', 'q_100', 'cos_mwd', 'sin_mwd']
+INFO:anemoi.inference.runner:Constant forcings inputs:
+INFO:anemoi.inference.runner:  ComputedForcings(['cos_latitude', 'cos_longitude', 'sin_latitude', 'sin_longitude'])
+INFO:anemoi.inference.runner:Dynamic forcings inputs:
+INFO:anemoi.inference.runner:  ComputedForcings(['cos_julian_day', 'cos_local_time', 'insolation', 'sin_julian_day', 'sin_local_time'])
+INFO:anemoi.inference.runner:Boundary forcings inputs:
+INFO:anemoi.inference.runner:--------------------------------------------------------------------------------
+INFO:anemoi.inference.runner:--------------------------------------------------------------------------------
+INFO:anemoi.inference.runner:Initial forcings:
+INFO:anemoi.inference.runner:  Constant forcings inputs:
+INFO:anemoi.inference.runner:    ComputedForcings(['cos_latitude', 'cos_longitude', 'sin_latitude', 'sin_longitude'])
+INFO:anemoi.inference.runner:  Dynamic forcings inputs:
+INFO:anemoi.inference.runner:    ComputedForcings(['cos_julian_day', 'cos_local_time', 'insolation', 'sin_julian_day', 'sin_local_time'])
+INFO:anemoi.inference.runner:--------------------------------------------------------------------------------
+INFO:anemoi.inference.runner:Constant forcings input: ComputedForcings(['cos_latitude', 'cos_longitude', 'sin_latitude', 'sin_longitude']) ['cos_latitude', 'cos_longitude', 'sin_latitude', 'sin_longitude'] ([datetime.datetime(1981, 5, 1, 18, 0), datetime.datetime(1981, 5, 2, 0, 0)])
+INFO:anemoi.inference.runner:Dynamic forcings input: ComputedForcings(['cos_julian_day', 'cos_local_time', 'insolation', 'sin_julian_day', 'sin_local_time']) ['cos_julian_day', 'cos_local_time', 'insolation', 'sin_julian_day', 'sin_local_time'] ([datetime.datetime(1981, 5, 1, 18, 0), datetime.datetime(1981, 5, 2, 0, 0)])
+INFO:anemoi.inference.runner:Expected shape for each input fields: (2, 542080)
+WARNING:anemoi.inference.runner:NaNs found in the following variables: ['cdww', 'cos_mwd', 'h1012', 'h1214', 'h1417', 'h1721', 'h2125', 'h2530', 'mwp', 'sd', 'sin_mwd', 'swh', 'swvl1', 'swvl2', 'wmb']
+INFO:anemoi.inference.runner:Preparing input tensor with shape (2, 106, 542080)
+INFO:anemoi.inference.runner:Checkpoint size: 948.3 MiB
+INFO:anemoi.inference.runner:Device is 'cuda'
+INFO:anemoi.inference.runner:Loading model from /net/spaces/scratch/anustupb-scratch2/aifs_single_v2/checkpoints/aifs-single-mse-2.0.ckpt
+INFO:anemoi.inference.runner:Loading checkpoint: 3.9 MiB/s
+INFO:anemoi.utils.timer:Loading Checkpoint(/net/spaces/scratch/anustupb-scratch2/aifs_single_v2/checkpoints/aifs-single-mse-2.0.ckpt): 4 minutes 2 seconds.
+INFO:anemoi.inference.runner:Lead time: 2 days, 0:00:00, time stepping: 6:00:00 Forecasting 8 steps
+INFO:anemoi.utils.timer:Forecasting step 6:00:00 (1981-05-02 06:00:00): 10 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 12:00:00 (1981-05-02 12:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 18:00:00 (1981-05-02 18:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 1 day, 0:00:00 (1981-05-03 00:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 1 day, 6:00:00 (1981-05-03 06:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 1 day, 12:00:00 (1981-05-03 12:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 1 day, 18:00:00 (1981-05-03 18:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:anemoi.utils.timer:Forecasting step 2 days, 0:00:00 (1981-05-04 00:00:00): 0.4 seconds.
+INFO:root:Processing field tp for saving
+INFO:root:Saving forecast to /net/spaces/monsoon/anustup/aifs_v2_runs/init_19810502T00.zarr...
+INFO:root:Forecast run completed for initialization date: 1981-05-02 00:00:00
+INFO:root:Exiting inference script.

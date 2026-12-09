@@ -1,0 +1,81 @@
+2026-12-08 19:56:51 ECMWF API python library 1.7.0
+2026-12-08 19:56:51 ECMWF API at https://api.ecmwf.int/v1
+2026-12-08 19:56:52 Welcome Anustup Biswas
+2026-12-08 19:56:53 
+2026-12-08 19:56:53 By downloading data from this dataset, you agree to the their terms:
+2026-12-08 19:56:53 Attribution 4.0 International(CC BY 4.0). If you do not agree with
+2026-12-08 19:56:53 such terms, do not download the data. For more information, please
+2026-12-08 19:56:53 visit https://www.ecmwf.int/en/terms-use
+2026-12-08 19:56:53 
+2026-12-08 19:56:53 In case of problems, please check https://software.ecmwf.int/wiki/display/WEBAPI/Web-API+Troubleshooting or contact servicedesk@ecmwf.int
+2026-12-08 19:56:53 In case of delays, please check  service activity page http://apps.ecmwf.int/webapi-activity/
+2026-12-08 19:56:54 Request submitted
+2026-12-08 19:56:54 Request id: 6b186106d2825bf53c170b8d
+2026-12-08 19:56:54 Request is submitted
+2026-12-08 19:56:55 Calling 'nice mars /tmp/20261208-1950/8a/tmp-_mars-glIA7j-55a8c24442446ab2407487a51b8d8eb5.req'
+2026-12-08 19:56:55 Forcing MIR_CACHE_PATH=/data/ec_coeff
+2026-12-08 19:56:55 mars - WARN -
+2026-12-08 19:56:55 mars - WARN -
+2026-12-08 19:56:55 MIR environment variables:
+2026-12-08 19:56:55 MIR_CACHE_PATH=/data/ec_coeff
+2026-12-08 19:56:55 MIR_LSM_NAMED=1km.climate.v013
+2026-12-08 19:56:55 Using MARS binary: /usr/local/apps/mars/versions/6.34.7.0/bin/mars.bin
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Welcome to MARS
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - MARS Client build stamp: 20260605135218
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - MARS Client bundle version: 6.34.7.0
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package mars-client version: 6.34.7
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package mir version: 1.23.9
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package odc version: 1.6.3
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package fdb version: 5.21.4
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package metkit version: 1.18.2
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package eckit version: 2.0.7
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - package eccodes version: 2.47.1
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Maximum retrieval size is 50.00 G
+2026-12-08 19:56:55 retrieve,stream=wave,levtype=sfc,param=140229,padding=0,step=0,expver=ix7j,time=0,date=19810501,type=an,class=rdmars - WARN   - 20261208.195654 - For wave data, LEVTYPE forced to Surface
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Automatic split on dates is on
+2026-12-08 19:56:55 
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Processing request 1
+2026-12-08 19:56:55 
+2026-12-08 19:56:55 RETRIEVE,
+2026-12-08 19:56:55     CLASS      = RD,
+2026-12-08 19:56:55     TYPE       = AN,
+2026-12-08 19:56:55     STREAM     = WAVE,
+2026-12-08 19:56:55     EXPVER     = ix7j,
+2026-12-08 19:56:55     REPRES     = SH,
+2026-12-08 19:56:55     LEVTYPE    = SFC,
+2026-12-08 19:56:55     PARAM      = 140229,
+2026-12-08 19:56:55     TIME       = 0000,
+2026-12-08 19:56:55     STEP       = 0,
+2026-12-08 19:56:55     DOMAIN     = G,
+2026-12-08 19:56:55     PADDING    = 0,
+2026-12-08 19:56:55     DATE       = 19810501
+2026-12-08 19:56:55 
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Web API request id: 6b186106d2825bf53c170b8d
+2026-12-08 19:56:55 mars - INFO   - 20261208.195654 - Requesting 1 field
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Setting SO_SNDBUF to 33554432 (32.00 M)
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Current value is 8192 (8.00 K)
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Setting SO_RCVBUF to 33554432 (32.00 M)
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Current value is 43690 (42.67 K)
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Calling mars on 'fdbprod', local port is 40670
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Server task is 462 [ATOS FDB]
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Retrieving from FDB [ATOS FDB]
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Looking up FDB indexes: 0.11767 second elapsed, 0.114963 second cpu [ATOS FDB]
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Calling mars on 'marsrd-core', local port is 43040
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Server task is 1780 [marsrd]
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - Request cost: 1 field, 3.83887 Mbytes online, nodes: mvr010 [marsrd]
+2026-12-08 19:56:55 mars - INFO   - 20261208.195655 - The efficiency of your requests in the last 12 hours is 100% [marsrd]
+2026-12-08 19:56:55 Request is active
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 - Transfering 4025350 bytes
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 - 1 field retrieved from 'marsrd'
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 - Request time:  wall: 8 sec
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 -   Processing in marsrd: wall: 7 sec
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 -   Visiting marsrd: wall: 8 sec
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 -   Read from network: 3.84 Mbyte(s) in < 1 sec [53.01 Mbyte/sec]
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 -   Writing to target file: 3.84 Mbyte(s) in < 1 sec [72.94 Mbyte/sec]
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 - Memory used: 45.54 Mbyte(s)
+2026-12-08 19:57:06 mars - INFO   - 20261208.195702 - No errors reported
+2026-12-08 19:57:06 Process '['nice', 'mars', '/tmp/20261208-1950/8a/tmp-_mars-glIA7j-55a8c24442446ab2407487a51b8d8eb5.req']' finished
+2026-12-08 19:57:06 Request is complete
+2026-12-08 19:57:06 Transfering 3.83887 Mbytes into /tmp/test_wave_1981_notebook.grib
+2026-12-08 19:57:06 From https://apps.ecmwf.int/api/streaming/public/blue/04/20261208-1950/4d/_mars-bol-webmars-public-svc-blue-003-54342865b81b2c5492b2b48959cd1afc-OwdjAO.grib
+2026-12-08 19:57:10 Transfer rate 984.694 Kbytes/s

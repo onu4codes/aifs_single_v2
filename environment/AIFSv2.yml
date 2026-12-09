@@ -1,0 +1,86 @@
+name: AIFSv2
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python>=3.11,<3.12
+  - pip
+  - setuptools
+  - wheel
+  - packaging
+  - ninja
+  - pip:
+      # 1. Base scientific and utility packages (no GPU or torch dependency)
+      - numpy>=2.0,<2.5
+      - scipy>=1.14
+      - pandas>=2.2
+      - xarray>=2025.1
+      - dask
+      - zarr>=3
+      - netcdf4
+      - cftime
+      - cfunits
+      - numcodecs
+      - matplotlib>=3.9
+      - cartopy>=0.25
+      - shapely>=2.0
+      - pyproj
+      - pyshp
+      - astropy>=7.0
+      - healpy
+      - pint
+      - anytree
+      - hydra-core
+      - omegaconf
+      - einops
+      - sympy
+      - networkx
+      - pyyaml
+      - requests
+      - httpx
+      - tqdm
+      - psutil
+      - rich
+      - jinja2
+      - pydantic>=2.10
+      - platformdirs
+      - termcolor
+      - markdown
+      - semantic-version
+      - lru-dict
+      - nvsmi
+      - multiurl
+      - huggingface-hub
+      - gcsfs
+      - google-cloud-storage
+      - eccodes
+      - eccodeslib
+      - cfgrib
+      - pdbufr
+      - earthkit-data
+      - earthkit-geo
+      - earthkit-meteo
+      - earthkit-regrid
+      - earthkit-utils
+      - ecmwf-api-client
+      - ecmwf-opendata
+      - ipykernel
+      - ipython
+      - jupyter-client
+      - jupyter-core
+
+      # 2. PyTorch (CUDA 12.8 build from the PyTorch index)
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch~=2.7.0
+      - torchvision~=0.22.0
+      - torchaudio~=2.7.0
+
+      # 3. Packages that depend on torch
+      - torch-geometric~=2.6.1
+      - anemoi-utils~=0.5.3
+      - anemoi-transform~=0.3.1
+      - anemoi-models~=0.9.3
+      - anemoi-inference~=0.8.3
+
+      # 4. Built last: compiles against the installed torch and CUDA
+      - flash-attn~=2.7.4
