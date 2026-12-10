@@ -56,10 +56,12 @@ EXP_VERS = {
     tuple(range(2000, 2019)): "ik27",
     tuple(range(2019, 2024)): "ijxo",
     tuple(range(2024, 2026)): "iocj",
+    tuple(range(2026, 2027)): "j5rf",
 }
 
-MONTHS = [5]  # May, June, July
-DAYS = [2]
+
+MONTHS = [5, 6, 7, 8]  # May, June, July, August
+WEEKDAYS = [0, 3]      # Monday = 0, Thursday = 3
 
 
 def get_expver(year):
@@ -125,8 +127,11 @@ def get_state(date):
 def get_dates(year):
     dates = []
     for month in MONTHS:
-        for day in DAYS:
-            dates.append(datetime.datetime(year, month, day))
+        day = datetime.datetime(year, month, 1)
+        while day.month == month:
+            if day.weekday() in WEEKDAYS:
+                dates.append(day)
+            day += datetime.timedelta(days=1)
     return dates
 
 

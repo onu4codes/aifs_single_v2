@@ -36,16 +36,24 @@ TFM_LATLON_N320 = load_npz(
 
 IC_DIR = REPO_ROOT / "IC" / "IC_state"
 WAVE_IC_DIR = Path("/net/spaces/monsoon/ECMWF_WAVE_DATASET")
-FCST_DIR = Path("/net/spaces/monsoon/anustup/aifs_v2_runs")
+FCST_DIR = Path("/net/spaces/monsoon/dconnelly/aifs_single_v2")
 FCST_DIR.mkdir(exist_ok=True, parents=True)
 
 CHECKPOINT_PATH = REPO_ROOT / "checkpoints" / "aifs-single-mse-2.0.ckpt"  # relative to the working directory (REPO_ROOT)
 
 # Lead time and bounding box for the saved output (lon in 0-360)
-FORECAST_HOURS = 2 * 24
-LAT_MIN, LAT_MAX = 6.5, 38.5
-LON_MIN, LON_MAX = 66.5, 100.0
-SAVE_FIELDS = ["tp"]
+FORECAST_HOURS = 40 * 24
+LAT_MIN, LAT_MAX = -11, 40
+LON_MIN, LON_MAX = 38, 160
+SAVE_FIELDS = [
+    "tp", "2t", "2d", "sp", "tcw",
+    "stl1", "stl2", "swvl1", "swvl2",
+    "q_1000", "q_850", "q_925", "q_500",
+    "t_1000", "t_850", "t_925",
+    "u_50", "u_200", "u_850",
+    "v_50", "v_200", "v_850",
+    "z_200", "z_500", "z_850", 
+]
 
 latitudes = np.linspace(90, -90, 721)
 longitudes = np.linspace(0, 359.75, 1440)
