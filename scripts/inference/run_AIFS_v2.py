@@ -46,15 +46,8 @@ FORECAST_HOURS = 40 * 24
 LAT_MIN, LAT_MAX = -11, 40
 LON_MIN, LON_MAX = 38, 160
 SAVE_FIELDS = [
-    "tp", "2t", "2d", "sp", "tcw",
-    "stl1", "stl2", "swvl1", "swvl2",
-    "q_1000", "q_850", "q_925", "q_500",
-    "t_1000", "t_850", "t_925",
-    "u_50", "u_200", "u_850",
-    "v_50", "v_200", "v_850",
-    "z_200", "z_500", "z_850", 
+    "2t", "q_850", "q_500", "sp", "swvl1", "t_850", "tcw", "tp", "u_200", "u_850", "v_200", "v_850", "z_200", "z_500", "t_500"
 ]
-
 latitudes = np.linspace(90, -90, 721)
 longitudes = np.linspace(0, 359.75, 1440)
 
