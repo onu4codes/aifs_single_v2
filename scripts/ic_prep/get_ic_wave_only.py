@@ -60,7 +60,7 @@ EXP_VERS = {
 }
 
 
-MONTHS = [5, 6, 7, 8]  # May, June, July, August
+MONTHS = [5]  # May, June, July, August
 WEEKDAYS = [0, 3]      # Monday = 0, Thursday = 3
 
 
